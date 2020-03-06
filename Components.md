@@ -4,6 +4,6 @@ When stored in a dictionary
 
 `Dictionary<int, Component>`
 
-the key integer can be set to the corresponding entity key.
+the dictionary key integer should be set to the corresponding entity key.
 
 ## TODO: Component interface usage
