@@ -1,0 +1,1 @@
+Render system contains systems which render objects to the screen.
