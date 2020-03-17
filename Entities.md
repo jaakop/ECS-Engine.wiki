@@ -1,4 +1,3 @@
-# Entities
 Entities work as keys to find your Components.
 
 ## Create new Entity
