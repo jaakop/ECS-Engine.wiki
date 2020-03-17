@@ -1,4 +1,3 @@
-# Components
 Components are containers storing one data type. These components should be stored in a dictionary.
 When stored in a dictionary
 
