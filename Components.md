@@ -8,7 +8,7 @@ the dictionary key integer should be set to the corresponding entity key.
 ## TODO: Component interface usage
 
 ## List of included Components
-Sprite
+[Sprite](https://github.com/jaakop/MonoGame-ECS-Engine/wiki/Sprite)
 
 Transform
 
