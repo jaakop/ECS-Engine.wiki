@@ -9,5 +9,7 @@ the dictionary key integer should be set to the corresponding entity key.
 
 ## List of included Components
 Sprite
+
 Transform
+
 RigidBody
