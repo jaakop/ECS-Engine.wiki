@@ -6,3 +6,8 @@ When stored in a dictionary
 the dictionary key integer should be set to the corresponding entity key.
 
 ## TODO: Component interface usage
+
+## List of included Components
+Sprite
+Transform
+RigidBody
